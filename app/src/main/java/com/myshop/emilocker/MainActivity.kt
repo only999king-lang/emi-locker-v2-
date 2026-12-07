@@ -143,8 +143,7 @@ class MainActivity : AppCompatActivity() {
             btnBattery.visibility = if (batteryOk) View.GONE else View.VISIBLE
             btnSave.isEnabled = overlayOk
         } else {
-            statusText.text = "Mode: HYBRID DATA-SAFE LOCK
-Complete all required permissions below:"
+            statusText.text = "Mode: HYBRID DATA-SAFE LOCK\nComplete all required permissions below:"
             val adminOk = dpm.isAdminActive(adminComponent)
             val accessOk = isAccessibilityEnabled()
 
