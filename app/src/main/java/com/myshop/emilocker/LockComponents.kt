@@ -44,8 +44,7 @@ class LockService : Service() {
                     }
 
                     val title = TextView(context).apply {
-                        text = "🔒 DEVICE LOCKED
-EMI PAYMENT OVERDUE"
+                        text = "🔒 DEVICE LOCKED\nEMI PAYMENT OVERDUE"
                         textSize = 24f
                         setTypeface(null, Typeface.BOLD)
                         setTextColor(Color.WHITE)
@@ -53,9 +52,7 @@ EMI PAYMENT OVERDUE"
                     }
 
                     val amountBox = TextView(context).apply {
-                        text = "
-Pending Due: ₹$due
-"
+                        text = "Pending Due: ₹$due"
                         textSize = 22f
                         setTypeface(null, Typeface.BOLD)
                         setTextColor(Color.parseColor("#FDE047"))
@@ -63,9 +60,7 @@ Pending Due: ₹$due
                     }
 
                     val msgView = TextView(context).apply {
-                        text = "$customMsg
-
-"
+                        text = "\n$customMsg\n"
                         textSize = 16f
                         setTextColor(Color.WHITE)
                         gravity = Gravity.CENTER
@@ -200,8 +195,7 @@ class LockActivity : AppCompatActivity() {
         }
 
         val header = TextView(this).apply {
-            text = "⚠️ EMI OVERDUE
-PHONE LOCKED"
+            text = "⚠️ EMI OVERDUE\nPHONE LOCKED"
             textSize = 26f
             setTypeface(null, Typeface.BOLD)
             setTextColor(Color.WHITE)
@@ -216,9 +210,7 @@ PHONE LOCKED"
         }
 
         val amountText = TextView(this).apply {
-            text = "
-Pending Amount: ₹$due
-"
+            text = "\nPending Amount: ₹$due"
             textSize = 22f
             setTypeface(null, Typeface.BOLD)
             setTextColor(Color.parseColor("#FDE047"))
@@ -226,9 +218,7 @@ Pending Amount: ₹$due
         }
 
         val info = TextView(this).apply {
-            text = "$customMsg
-
-"
+            text = "$customMsg"
             textSize = 16f
             setTextColor(Color.WHITE)
             gravity = Gravity.CENTER
