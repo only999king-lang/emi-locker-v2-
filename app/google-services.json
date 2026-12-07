@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "919631997684",
+    "firebase_url": "https://emilocker-6d885-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "emilocker-6d885",
+    "storage_bucket": "emilocker-6d885.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919631997684:android:375f1b50cda6e723fc8ca1",
+        "android_client_info": {
+          "package_name": "com.myshop.emilocker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqaARB2YfILWsZsgW86EPBq6sk0AXslb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
